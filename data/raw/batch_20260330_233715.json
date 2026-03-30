@@ -1,0 +1,1008 @@
+{
+  "batch_id": "20260330_233715",
+  "generated_at": "2026-03-30T23:37:15.696363+00:00",
+  "bug_injected": null,
+  "sensor_count": 50,
+  "readings": [
+    {
+      "sensor_id": "sensor_001",
+      "timestamp": "2026-03-30T23:37:15.696427+00:00",
+      "readings": {
+        "temperature": {
+          "value": 65.4,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 229.8,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 5.0,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_002",
+      "timestamp": "2026-03-30T23:37:15.696450+00:00",
+      "readings": {
+        "temperature": {
+          "value": 91.81,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 211.95,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.72,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_003",
+      "timestamp": "2026-03-30T23:37:15.696463+00:00",
+      "readings": {
+        "temperature": {
+          "value": 88.92,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 224.99,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.34,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_004",
+      "timestamp": "2026-03-30T23:37:15.696475+00:00",
+      "readings": {
+        "temperature": {
+          "value": 63.78,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 236.87,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.48,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_005",
+      "timestamp": "2026-03-30T23:37:15.696486+00:00",
+      "readings": {
+        "temperature": {
+          "value": 75.7,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 216.8,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.47,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_006",
+      "timestamp": "2026-03-30T23:37:15.696891+00:00",
+      "readings": {
+        "temperature": {
+          "value": 62.8,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 223.93,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.14,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_007",
+      "timestamp": "2026-03-30T23:37:15.696905+00:00",
+      "readings": {
+        "temperature": {
+          "value": 94.47,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 221.94,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.76,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_008",
+      "timestamp": "2026-03-30T23:37:15.696912+00:00",
+      "readings": {
+        "temperature": {
+          "value": 90.19,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 233.17,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.37,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_009",
+      "timestamp": "2026-03-30T23:37:15.696924+00:00",
+      "readings": {
+        "temperature": {
+          "value": 78.17,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 237.53,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.4,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_010",
+      "timestamp": "2026-03-30T23:37:15.696936+00:00",
+      "readings": {
+        "temperature": {
+          "value": 90.43,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 213.6,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.58,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_011",
+      "timestamp": "2026-03-30T23:37:15.696947+00:00",
+      "readings": {
+        "temperature": {
+          "value": 77.67,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 227.37,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.07,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_012",
+      "timestamp": "2026-03-30T23:37:15.696958+00:00",
+      "readings": {
+        "temperature": {
+          "value": 73.04,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 211.37,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.5,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_013",
+      "timestamp": "2026-03-30T23:37:15.696976+00:00",
+      "readings": {
+        "temperature": {
+          "value": 88.77,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 234.67,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.67,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_014",
+      "timestamp": "2026-03-30T23:37:15.696988+00:00",
+      "readings": {
+        "temperature": {
+          "value": 92.82,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 225.01,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.82,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_015",
+      "timestamp": "2026-03-30T23:37:15.697001+00:00",
+      "readings": {
+        "temperature": {
+          "value": 72.86,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 218.02,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.69,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_016",
+      "timestamp": "2026-03-30T23:37:15.697013+00:00",
+      "readings": {
+        "temperature": {
+          "value": 97.94,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 223.04,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.01,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_017",
+      "timestamp": "2026-03-30T23:37:15.697026+00:00",
+      "readings": {
+        "temperature": {
+          "value": 99.2,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 213.57,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.66,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_018",
+      "timestamp": "2026-03-30T23:37:15.697038+00:00",
+      "readings": {
+        "temperature": {
+          "value": 76.45,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 224.84,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.23,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_019",
+      "timestamp": "2026-03-30T23:37:15.697049+00:00",
+      "readings": {
+        "temperature": {
+          "value": 87.71,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 232.62,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.28,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_020",
+      "timestamp": "2026-03-30T23:37:15.697061+00:00",
+      "readings": {
+        "temperature": {
+          "value": 74.92,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 231.5,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.91,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_021",
+      "timestamp": "2026-03-30T23:37:15.697072+00:00",
+      "readings": {
+        "temperature": {
+          "value": 97.77,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 225.6,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.56,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_022",
+      "timestamp": "2026-03-30T23:37:15.697084+00:00",
+      "readings": {
+        "temperature": {
+          "value": 74.72,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 219.97,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.09,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_023",
+      "timestamp": "2026-03-30T23:37:15.697095+00:00",
+      "readings": {
+        "temperature": {
+          "value": 97.49,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 211.57,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.05,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_024",
+      "timestamp": "2026-03-30T23:37:15.697106+00:00",
+      "readings": {
+        "temperature": {
+          "value": 74.07,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 212.24,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.57,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_025",
+      "timestamp": "2026-03-30T23:37:15.697118+00:00",
+      "readings": {
+        "temperature": {
+          "value": 83.0,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 230.38,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.67,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_026",
+      "timestamp": "2026-03-30T23:37:15.697128+00:00",
+      "readings": {
+        "temperature": {
+          "value": 89.45,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 221.43,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.3,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_027",
+      "timestamp": "2026-03-30T23:37:15.697139+00:00",
+      "readings": {
+        "temperature": {
+          "value": 72.24,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 230.48,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.49,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_028",
+      "timestamp": "2026-03-30T23:37:15.697152+00:00",
+      "readings": {
+        "temperature": {
+          "value": 63.09,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 215.61,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.82,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_029",
+      "timestamp": "2026-03-30T23:37:15.697163+00:00",
+      "readings": {
+        "temperature": {
+          "value": 64.1,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 215.33,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.99,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_030",
+      "timestamp": "2026-03-30T23:37:15.697170+00:00",
+      "readings": {
+        "temperature": {
+          "value": 96.34,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 228.59,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.93,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_031",
+      "timestamp": "2026-03-30T23:37:15.697176+00:00",
+      "readings": {
+        "temperature": {
+          "value": 70.95,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 210.35,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.33,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_032",
+      "timestamp": "2026-03-30T23:37:15.697182+00:00",
+      "readings": {
+        "temperature": {
+          "value": 67.83,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 221.56,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.44,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_033",
+      "timestamp": "2026-03-30T23:37:15.697190+00:00",
+      "readings": {
+        "temperature": {
+          "value": 66.11,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 210.94,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.78,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_034",
+      "timestamp": "2026-03-30T23:37:15.697198+00:00",
+      "readings": {
+        "temperature": {
+          "value": 80.87,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 226.53,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.12,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_035",
+      "timestamp": "2026-03-30T23:37:15.697204+00:00",
+      "readings": {
+        "temperature": {
+          "value": 69.11,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 237.15,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.43,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_036",
+      "timestamp": "2026-03-30T23:37:15.697212+00:00",
+      "readings": {
+        "temperature": {
+          "value": 72.56,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 225.39,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.81,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_037",
+      "timestamp": "2026-03-30T23:37:15.697218+00:00",
+      "readings": {
+        "temperature": {
+          "value": 80.03,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 217.81,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.97,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_038",
+      "timestamp": "2026-03-30T23:37:15.697224+00:00",
+      "readings": {
+        "temperature": {
+          "value": 76.15,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 229.09,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.98,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_039",
+      "timestamp": "2026-03-30T23:37:15.697230+00:00",
+      "readings": {
+        "temperature": {
+          "value": 69.12,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 232.49,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.75,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_040",
+      "timestamp": "2026-03-30T23:37:15.697237+00:00",
+      "readings": {
+        "temperature": {
+          "value": 82.39,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 227.72,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.23,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_041",
+      "timestamp": "2026-03-30T23:37:15.697251+00:00",
+      "readings": {
+        "temperature": {
+          "value": 93.83,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 238.64,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.1,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_042",
+      "timestamp": "2026-03-30T23:37:15.697260+00:00",
+      "readings": {
+        "temperature": {
+          "value": 65.21,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 235.81,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.27,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_043",
+      "timestamp": "2026-03-30T23:37:15.697267+00:00",
+      "readings": {
+        "temperature": {
+          "value": 62.52,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 237.21,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.46,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_044",
+      "timestamp": "2026-03-30T23:37:15.697273+00:00",
+      "readings": {
+        "temperature": {
+          "value": 68.47,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 234.04,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.82,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_045",
+      "timestamp": "2026-03-30T23:37:15.697279+00:00",
+      "readings": {
+        "temperature": {
+          "value": 73.55,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 226.87,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.26,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_046",
+      "timestamp": "2026-03-30T23:37:15.697285+00:00",
+      "readings": {
+        "temperature": {
+          "value": 99.26,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 224.54,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 2.81,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_2",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_047",
+      "timestamp": "2026-03-30T23:37:15.697293+00:00",
+      "readings": {
+        "temperature": {
+          "value": 97.45,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 230.66,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.25,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_3",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_048",
+      "timestamp": "2026-03-30T23:37:15.697299+00:00",
+      "readings": {
+        "temperature": {
+          "value": 66.25,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 228.22,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 1.72,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_4",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_049",
+      "timestamp": "2026-03-30T23:37:15.697306+00:00",
+      "readings": {
+        "temperature": {
+          "value": 63.12,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 217.74,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 3.31,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_5",
+      "status": "active"
+    },
+    {
+      "sensor_id": "sensor_050",
+      "timestamp": "2026-03-30T23:37:15.697312+00:00",
+      "readings": {
+        "temperature": {
+          "value": 89.53,
+          "unit": "fahrenheit"
+        },
+        "voltage": {
+          "value": 225.33,
+          "unit": "volts"
+        },
+        "pressure": {
+          "value": 4.74,
+          "unit": "bar"
+        }
+      },
+      "location": "factory_floor_1",
+      "status": "active"
+    }
+  ]
+}
