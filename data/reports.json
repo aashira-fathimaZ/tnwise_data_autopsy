@@ -1,0 +1,82 @@
+[
+  {
+    "case_id": "AUTOPSY-20260331_003004",
+    "timestamp": "2026-03-31T00:30:04.780926+00:00",
+    "severity": "CRITICAL",
+    "failure_type": "Unit Mismatch",
+    "executive_summary": "The factory sensor data pipeline has failed due to a unit mismatch issue, where all 50 sensors reported temperature values in Celsius instead of the expected Fahrenheit. This has caused the normalization stage to fail, resulting in a complete pipeline failure. The issue was likely caused by a configuration error or a bug in the sensor data collection process.",
+    "root_cause": "The root cause of the failure is a unit mismatch between the expected and actual units of measurement for the temperature metric. The pipeline was expecting temperature values in Fahrenheit, but the sensors reported values in Celsius, causing the normalization stage to fail.",
+    "failure_timeline": [
+      "Step 1: The ingest stage successfully read the sensor data from the file batch_20260331_003004.json",
+      "Step 2: The normalize stage attempted to process the sensor data, but failed due to the unit mismatch issue",
+      "Step 3: The failure was detected and logged by the pipeline monitoring system"
+    ],
+    "affected_components": [
+      "ingest",
+      "normalize"
+    ],
+    "affected_sensor_count": 50,
+    "recommendation": "Update the sensor configuration to report temperature values in Fahrenheit, or update the pipeline to handle temperature values in Celsius. Additionally, implement data validation checks to detect and handle unit mismatches in the future.",
+    "prevention": "To prevent this issue in the future, implement regular data validation checks and unit tests to ensure that the sensor data is correctly formatted and matches the expected units of measurement. Additionally, consider implementing automated data transformation and conversion processes to handle unit mismatches and other data inconsistencies."
+  },
+  {
+    "case_id": "AUTOPSY-20260331_003101",
+    "timestamp": "2026-03-31T00:31:02.888084+00:00",
+    "severity": "CRITICAL",
+    "failure_type": "Schema Drift",
+    "executive_summary": "The factory sensor data pipeline failed due to a schema drift issue, where all 50 sensors reported unexpected fields. This caused the normalization stage to fail, resulting in a complete pipeline failure. The issue was likely caused by a change in the sensor firmware or configuration.",
+    "root_cause": "The root cause of the failure is the introduction of an unexpected field 'firmware_version' in the sensor data, which is not accounted for in the pipeline's schema. This field is present in all 50 sensors, indicating a widespread issue.",
+    "failure_timeline": [
+      "Step 1: The ingest stage successfully read the batch file and passed basic validation for all 50 sensors.",
+      "Step 2: The normalize stage attempted to process the sensor data, but encountered the unexpected 'firmware_version' field in all sensors, causing a schema drift error.",
+      "Step 3: The pipeline failure was detected and reported, with detailed error messages and affected sensor information."
+    ],
+    "affected_components": [
+      "ingest",
+      "normalize"
+    ],
+    "affected_sensor_count": 50,
+    "recommendation": "Update the pipeline schema to include the 'firmware_version' field, or modify the sensor configuration to remove this field from the output data. Additionally, implement automated schema validation and monitoring to detect similar issues in the future.",
+    "prevention": "To prevent similar issues, implement regular schema validation and monitoring, and establish a change management process to ensure that any changes to the sensor firmware or configuration are properly accounted for in the pipeline schema."
+  },
+  {
+    "case_id": "AUTOPSY-20260331_003113",
+    "timestamp": "2026-03-31T00:31:13.923829+00:00",
+    "severity": "CRITICAL",
+    "failure_type": "Null Flood",
+    "executive_summary": "The factory sensor data pipeline failed due to a null flood, where all 50 sensors reported null values for temperature, voltage, and pressure. This caused the normalization stage to fail, resulting in a complete loss of data for the batch. The bug was intentionally injected as part of the testing process.",
+    "root_cause": "The root cause of the failure is the 'null_flood' bug that was injected into the batch, which caused all sensors to report null values for their readings. This led to a validation issue in the ingest stage, where 150 issues were detected, and ultimately resulted in the failure of the normalization stage.",
+    "failure_timeline": [
+      "Step 1: The ingest stage began processing the batch and detected null values for temperature, voltage, and pressure from all 50 sensors.",
+      "Step 2: The validation issues were detected in the ingest stage, with 150 issues reported, but the pipeline continued to the normalization stage.",
+      "Step 3: The normalization stage failed due to the null flood, with all 50 sensors reporting null values, resulting in a complete loss of data for the batch."
+    ],
+    "affected_components": [
+      "ingest",
+      "normalize"
+    ],
+    "affected_sensor_count": 50,
+    "recommendation": "To fix this issue, the null values should be replaced with valid readings or handled appropriately in the pipeline. This can be done by adding data quality checks and handling mechanisms in the ingest and normalization stages.",
+    "prevention": "To prevent this issue in the future, the pipeline should be designed to handle null values and other data quality issues. This can be achieved by implementing robust data validation and handling mechanisms, as well as monitoring the pipeline for signs of data quality issues."
+  },
+  {
+    "case_id": "AUTOPSY-20260331_003120",
+    "timestamp": "2026-03-31T00:31:21.325388+00:00",
+    "severity": "CRITICAL",
+    "failure_type": "Distribution Drift",
+    "executive_summary": "The factory sensor data pipeline failed due to a critical distribution drift issue, where all 50 sensors reported temperature and voltage values outside of the expected ranges. This failure occurred during the normalization stage of the pipeline, causing the entire batch to be rejected. The issue was likely caused by a sudden change in the sensor calibration or environmental conditions.",
+    "root_cause": "The root cause of the failure is a distribution drift in the sensor data, where the temperature and voltage values are no longer within the expected ranges of 60.0 to 100.0 and 210.0 to 240.0, respectively. This drift is likely due to a change in the sensor calibration or environmental conditions, such as a sudden increase in temperature or humidity.",
+    "failure_timeline": [
+      "Step 1: The ingest stage of the pipeline successfully read the sensor data from the file batch_20260331_003120.json",
+      "Step 2: The normalization stage of the pipeline attempted to normalize the sensor data, but detected a distribution drift in the temperature and voltage values",
+      "Step 3: The pipeline failed and reported the distribution drift issue, causing the entire batch to be rejected"
+    ],
+    "affected_components": [
+      "ingest",
+      "normalize"
+    ],
+    "affected_sensor_count": 50,
+    "recommendation": "Recalibrate the sensors to ensure they are reporting accurate temperature and voltage values within the expected ranges. Additionally, review the environmental conditions and sensor placement to ensure they are not contributing to the distribution drift.",
+    "prevention": "To prevent this issue in the future, implement real-time monitoring of the sensor data to detect distribution drifts early, and establish a regular calibration schedule for the sensors to ensure they remain accurate over time."
+  }
+]
