@@ -1,4 +1,6 @@
 import os
+import glob
+import sys
 from backend.lineage_logger import clear_logs
 from backend.generator import generate_batch
 from backend.ingest import run as run_ingest
@@ -19,19 +21,25 @@ def run_pipeline(bug_type: str = None):
     # ── Step 1: Clear old logs ────────────────────────────────
     clear_logs()
 
-    # ── Step 2: Generate sensor data ──────────────────────────
+    # ── Step 2: Clean old batch files ────────────────────────
+    old_files = glob.glob(os.path.join('data', 'raw', 'batch_*.json'))
+    for f in old_files:
+        os.remove(f)
+    print("🧹 Old batch files cleared")
+
+    # ── Step 3: Generate sensor data ─────────────────────────
     print("\n📡 Generating sensor data...")
     batch_file = generate_batch(bug_type)
 
-    # ── Step 3: Ingest ────────────────────────────────────────
+    # ── Step 4: Ingest ────────────────────────────────────────
     print("\n📥 Running ingest...")
     batch = run_ingest(batch_file)
 
-    # ── Step 4: Normalize ─────────────────────────────────────
+    # ── Step 5: Normalize ─────────────────────────────────────
     print("\n🔍 Running normalize...")
     normalized = run_normalize(batch)
 
-    # ── Step 5: Aggregate ─────────────────────────────────────
+    # ── Step 6: Aggregate ─────────────────────────────────────
     print("\n📊 Running aggregate...")
     result = run_aggregate(normalized)
 
@@ -42,6 +50,5 @@ def run_pipeline(bug_type: str = None):
     return result
 
 if __name__ == "__main__":
-    import sys
     bug = sys.argv[1] if len(sys.argv) > 1 else None
     run_pipeline(bug)

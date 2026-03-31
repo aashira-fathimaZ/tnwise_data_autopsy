@@ -78,5 +78,25 @@
     "affected_sensor_count": 50,
     "recommendation": "Recalibrate the sensors to ensure they are reporting accurate temperature and voltage values within the expected ranges. Additionally, review the environmental conditions and sensor placement to ensure they are not contributing to the distribution drift.",
     "prevention": "To prevent this issue in the future, implement real-time monitoring of the sensor data to detect distribution drifts early, and establish a regular calibration schedule for the sensors to ensure they remain accurate over time."
+  },
+  {
+    "case_id": "AUTOPSY-20260331_065631",
+    "timestamp": "2026-03-31T06:56:43.908029+00:00",
+    "severity": "CRITICAL",
+    "failure_type": "Unit Mismatch",
+    "executive_summary": "The factory sensor data pipeline failed due to a unit mismatch issue, where all 50 sensors reported temperature values in Celsius instead of the expected Fahrenheit. This discrepancy caused the normalization stage to fail, halting the pipeline. The issue was likely caused by a configuration error or a bug in the sensor data collection process.",
+    "root_cause": "The root cause of the failure is a unit mismatch between the expected and actual units of measurement for the temperature metric. The pipeline expected temperature values to be in Fahrenheit, but the sensors reported values in Celsius, resulting in a normalization failure.",
+    "failure_timeline": [
+      "Step 1: The ingest stage successfully read the sensor data file and passed basic validation.",
+      "Step 2: The normalize stage attempted to process the sensor data, but encountered a unit mismatch issue, causing all 50 sensors to fail normalization.",
+      "Step 3: The pipeline failure was detected and logged, including detailed information about the affected sensors and the nature of the unit mismatch issue."
+    ],
+    "affected_components": [
+      "ingest",
+      "normalize"
+    ],
+    "affected_sensor_count": 50,
+    "recommendation": "Update the sensor configuration to report temperature values in Fahrenheit, or modify the pipeline to handle temperature values in Celsius. Additionally, implement data validation and unit conversion checks to prevent similar issues in the future.",
+    "prevention": "To prevent this issue in the future, implement rigorous data validation and unit testing for the sensor data collection process, and ensure that the pipeline is designed to handle potential unit mismatches and other data quality issues."
   }
 ]

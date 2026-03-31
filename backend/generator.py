@@ -7,19 +7,38 @@ from datetime import datetime, timezone
 NUM_SENSORS = 50
 OUTPUT_DIR = os.path.join(os.path.dirname(__file__), '..', 'data', 'raw')
 
+# ── Real industrial sensor names ──────────────────────────────
+SENSOR_CATALOG = [
+    {"id": "HVAC-{:02d}",    "location": "Assembly Line A",  "floor": "Ground Floor"},
+    {"id": "BOILER-{:02d}",  "location": "Assembly Line B",  "floor": "Ground Floor"},
+    {"id": "GRID-{:02d}",    "location": "Power Substation", "floor": "Utility Block"},
+    {"id": "COOL-{:02d}",    "location": "Cooling Tower",    "floor": "Rooftop"},
+    {"id": "PRESS-{:02d}",   "location": "Press Unit C",     "floor": "First Floor"},
+]
+
+PLANT_NAME = "Tamil Nadu Smart Manufacturing Plant — Unit 3"
+PLANT_CODE = "TNSMP-U3"
+
 SENSOR_RANGES = {
-    "temperature": {"min": 60.0, "max": 100.0, "unit": "fahrenheit"},
+    "temperature": {"min": 60.0,  "max": 100.0, "unit": "fahrenheit"},
     "voltage":     {"min": 210.0, "max": 240.0, "unit": "volts"},
     "pressure":    {"min": 1.0,   "max": 5.0,   "unit": "bar"},
 }
 
 # ── Single sensor reading ─────────────────────────────────────
-def generate_reading(sensor_id: int, bug_type: str = None) -> dict:
+def generate_reading(sensor_index: int, bug_type: str = None) -> dict:
+    # Pick sensor type from catalog
+    catalog      = SENSOR_CATALOG[sensor_index % len(SENSOR_CATALOG)]
+    sensor_id    = catalog["id"].format(sensor_index + 1)
+    location     = catalog["location"]
+    floor        = catalog["floor"]
+
     readings = {}
     for metric, cfg in SENSOR_RANGES.items():
         value = round(random.uniform(cfg["min"], cfg["max"]), 2)
         readings[metric] = {"value": value, "unit": cfg["unit"]}
 
+    # ── Bug injections ────────────────────────────────────────
     if bug_type == "unit_mismatch":
         readings["temperature"]["unit"] = "celsius"
 
@@ -35,23 +54,28 @@ def generate_reading(sensor_id: int, bug_type: str = None) -> dict:
         readings["voltage"]["value"]     = round(random.uniform(400.0, 600.0), 2)
 
     return {
-        "sensor_id": f"sensor_{sensor_id:03d}",
-        "timestamp": datetime.now(timezone.utc).isoformat(),
-        "readings":  readings,
-        "location":  f"factory_floor_{(sensor_id % 5) + 1}",
-        "status":    "active",
+        "sensor_id":   sensor_id,
+        "plant":       PLANT_NAME,
+        "plant_code":  PLANT_CODE,
+        "timestamp":   datetime.now(timezone.utc).isoformat(),
+        "readings":    readings,
+        "location":    location,
+        "floor":       floor,
+        "status":      "active",
     }
 
-# ── Generate full batch of 50 sensors ────────────────────────
+# ── Generate full batch ───────────────────────────────────────
 def generate_batch(bug_type: str = None) -> str:
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
     batch = {
         "batch_id":     datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S"),
         "generated_at": datetime.now(timezone.utc).isoformat(),
+        "plant":        PLANT_NAME,
+        "plant_code":   PLANT_CODE,
         "bug_injected": bug_type,
         "sensor_count": NUM_SENSORS,
-        "readings":     [generate_reading(i, bug_type) for i in range(1, NUM_SENSORS + 1)],
+        "readings":     [generate_reading(i, bug_type) for i in range(NUM_SENSORS)],
     }
 
     filename = f"batch_{batch['batch_id']}.json"
@@ -63,6 +87,5 @@ def generate_batch(bug_type: str = None) -> str:
     print(f"✅ Generated {filename} — {NUM_SENSORS} sensors — bug: {bug_type or 'none'}")
     return filepath
 
-# ── Run directly to test ──────────────────────────────────────
 if __name__ == "__main__":
     generate_batch()

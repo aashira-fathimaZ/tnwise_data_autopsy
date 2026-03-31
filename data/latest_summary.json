@@ -1,17 +1,17 @@
 {
-  "batch_id": "20260331_002749",
+  "batch_id": "20260331_014046",
   "total_sensors": 50,
   "averages": {
-    "temperature": 79.17,
-    "voltage": 225.88,
-    "pressure": 3.03
+    "temperature": 80.34,
+    "voltage": 222.43,
+    "pressure": 3.29
   },
   "floor_counts": {
-    "factory_floor_2": 10,
-    "factory_floor_3": 10,
-    "factory_floor_4": 10,
-    "factory_floor_5": 10,
-    "factory_floor_1": 10
+    "Assembly Line A": 10,
+    "Assembly Line B": 10,
+    "Power Substation": 10,
+    "Cooling Tower": 10,
+    "Press Unit C": 10
   },
   "status": "healthy"
 }
